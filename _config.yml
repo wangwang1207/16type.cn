@@ -1,0 +1,8 @@
+title: 16Type Personality Framework & Web Architecture Guide
+description: 16 型人格（MBTI）理论框架、荣格八维认知功能参考指南，以及静态测评网站的前端架构实践笔记。
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: true

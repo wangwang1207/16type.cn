@@ -1,7 +1,7 @@
 # 16Type Personality Framework & Web Architecture Guide
 
 [![Website](https://img.shields.io/badge/Website-16type.cn-6366f1)](https://www.16type.cn)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE.md)
 
 16 型人格（MBTI）理论框架、荣格八维认知功能参考指南，以及静态测评网站的前端架构实践笔记。
 
@@ -36,7 +36,7 @@
 | **守护者 (Sentinels)** | 务实、责任感、重视秩序与稳定 | `ISTJ` · `ISFJ` · `ESTJ` · `ESFJ` |
 | **探险家 (Explorers)** | 灵活、行动派、适应力强与体验导向 | `ISTP` · `ISFP` · `ESTP` · `ESFP` |
 
-更多关于四大偏好维度（E/I、S/N、T/F、J/P）与荣格八维功能栈（Cognitive Function Stack）的详细对照，请参阅：[docs/dimensions-and-functions.md](./docs/dimensions-and-functions.md)。
+更多关于四大偏好维度（E/I、S/N、T/F、J/P）与荣格八维功能栈（Cognitive Function Stack）的详细对照，请参阅：[docs/dimensions-and-functions.md](./docs/dimensions-and-functions)。
 
 ---
 
@@ -48,7 +48,7 @@
 - **字体与性能**：使用 `next/font` 本地托管字体资源，配合基于 `IntersectionObserver` 的轻量渐入动效。
 - **SEO 基础结构**：语义化 HTML、规范的 Meta / Open Graph 信息、静态 Sitemap 与清晰的 URL 层级。
 
-详细技术笔记请参阅：[docs/architecture-notes.md](./docs/architecture-notes.md)。
+详细技术笔记请参阅：[docs/architecture-notes.md](./docs/architecture-notes)。
 
 ---
 
@@ -58,4 +58,4 @@
 
 ## 📄 License
 
-本项目文档与参考资料基于 [MIT License](./LICENSE) 开源。
+本项目文档与参考资料基于 [MIT License](./LICENSE.md) 开源。
